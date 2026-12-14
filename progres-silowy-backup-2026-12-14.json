@@ -1,0 +1,1126 @@
+{
+  "app": "Progres Siłowy",
+  "exportedAt": "2026-12-14T21:27:32.208Z",
+  "templates": [
+    {
+      "id": "tpl-wtorek",
+      "name": "Trening 1",
+      "exercises": [
+        {
+          "id": "wt-narciarz",
+          "name": "Narciarz",
+          "defaultWeight": 42,
+          "defaultSets": [
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "id": "wt-czworki",
+          "name": "Czwórki",
+          "defaultWeight": 89,
+          "defaultSets": [
+            10,
+            9,
+            9,
+            9
+          ]
+        },
+        {
+          "id": "wt-dwojki",
+          "name": "Dwójki",
+          "defaultWeight": 81,
+          "defaultSets": [
+            7,
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "id": "wt-wyciskanie",
+          "name": "Wyciskanie",
+          "defaultWeight": 97.5,
+          "defaultSets": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "progressionStep": 2.5
+        },
+        {
+          "id": "wt-brzuch-nogi",
+          "name": "Brzuch unoszenie nóg",
+          "defaultWeight": 0,
+          "defaultSets": [
+            22,
+            22,
+            22
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "wt-wyciskanie-hantli",
+          "name": "Wyciskanie hantli",
+          "defaultWeight": 32,
+          "defaultSets": [
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "id": "wt-triceps-francuzy",
+          "name": "Triceps Francuzy",
+          "defaultWeight": 35,
+          "defaultSets": [
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "id": "wt-triceps-wyciag",
+          "name": "Triceps na wyciągu",
+          "defaultWeight": 28.75,
+          "defaultSets": [
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "id": "wt-face-pull",
+          "name": "Face pull matiego 2 ruchy",
+          "defaultWeight": 12.5,
+          "defaultSets": [
+            11,
+            11,
+            11
+          ]
+        },
+        {
+          "id": "wt-biceps-modlitewnik",
+          "name": "Biceps modlitewnik",
+          "defaultWeight": 40,
+          "defaultSets": [
+            10,
+            9,
+            7,
+            7
+          ]
+        },
+        {
+          "id": "wt-rolowanie",
+          "name": "Rolowanie",
+          "defaultWeight": 0,
+          "defaultSets": [
+            1
+          ],
+          "isMobility": true
+        }
+      ]
+    },
+    {
+      "id": "tpl-czwartek",
+      "name": "Trening 2",
+      "warmupNote": "Ćwiczenie na odpalanie pośladka",
+      "exercises": [
+        {
+          "id": "cz-martwy-ciag",
+          "name": "Martwy ciąg",
+          "defaultWeight": 117.5,
+          "defaultSets": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "progressionStep": 2.5,
+          "note": "Dokładać po 2,5 kg"
+        },
+        {
+          "id": "cz-wykroki",
+          "name": "Wykroki z rotacją wsteczną (skręt brzucha)",
+          "defaultWeight": 25,
+          "defaultSets": [
+            6,
+            6,
+            6
+          ],
+          "note": "Każda noga"
+        },
+        {
+          "id": "cz-podciaganie-szeroko",
+          "name": "Podciąganie szeroko",
+          "defaultWeight": 0,
+          "defaultSets": [
+            7,
+            7,
+            6
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "cz-podciaganie-wasko",
+          "name": "Podciąganie wąsko",
+          "defaultWeight": 0,
+          "defaultSets": [
+            7,
+            7,
+            6
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "cz-przyciaganie-plecy",
+          "name": "Przyciąganie na plecy na wyciągu szeroko",
+          "defaultWeight": 82,
+          "defaultSets": [
+            8,
+            7,
+            7
+          ]
+        },
+        {
+          "id": "cz-klatka-objetosc",
+          "name": "Klatka objętość",
+          "defaultWeight": 60,
+          "defaultSets": [
+            15,
+            15,
+            15
+          ]
+        },
+        {
+          "id": "cz-rozciaganie",
+          "name": "Rozciąganie + rolowanie",
+          "defaultWeight": 0,
+          "defaultSets": [
+            1
+          ],
+          "isMobility": true
+        }
+      ]
+    },
+    {
+      "id": "tpl-niedziela",
+      "name": "Trening 3",
+      "exercises": [
+        {
+          "id": "nd-przysiady",
+          "name": "Przysiady",
+          "defaultWeight": 85,
+          "defaultSets": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "progressionStep": 2.5,
+          "note": "Dokładać po 2,5 kg"
+        },
+        {
+          "id": "nd-wznosy-brama",
+          "name": "Wznosy ramion na bramie na barki",
+          "defaultWeight": 7.5,
+          "defaultSets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "note": "6 serii"
+        },
+        {
+          "id": "nd-wznosy-ramion",
+          "name": "Wznosy ramion",
+          "defaultWeight": 12,
+          "defaultSets": [
+            9,
+            9,
+            9
+          ],
+          "isSuperset": true,
+          "note": "Superseria"
+        },
+        {
+          "id": "nd-unoszenie-nad-glowe",
+          "name": "Unoszenie hantli nad głowę",
+          "defaultWeight": 22,
+          "defaultSets": [
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "id": "nd-triceps-lokcie",
+          "name": "Triceps w oparciu łokci o wyciąg (miejsce na kolana)",
+          "defaultWeight": 20,
+          "defaultSets": [
+            9,
+            9,
+            9,
+            9
+          ]
+        },
+        {
+          "id": "nd-biceps-kamil",
+          "name": "Biceps na wyciągu a la Kamil",
+          "defaultWeight": 28.75,
+          "defaultSets": [
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "id": "nd-herkulesy",
+          "name": "Herkulesy",
+          "defaultWeight": 12.5,
+          "defaultSets": [
+            9,
+            9,
+            9
+          ]
+        },
+        {
+          "id": "nd-odwrocone-brzuszki",
+          "name": "Odwrócone brzuszki",
+          "defaultWeight": 0,
+          "defaultSets": [
+            10,
+            10,
+            10
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "nd-brzuch-mata",
+          "name": "Brzuch na macie — scyzoryki z nogami w górze",
+          "defaultWeight": 0,
+          "defaultSets": [
+            5,
+            5,
+            5
+          ],
+          "isBodyweight": true,
+          "note": "Ostatnio udało się 5x 3 serie"
+        },
+        {
+          "id": "nd-rozciaganie",
+          "name": "Rozciąganie + rolowanie",
+          "defaultWeight": 0,
+          "defaultSets": [
+            1
+          ],
+          "isMobility": true
+        }
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-starter-wt-3",
+      "templateId": "tpl-wtorek",
+      "templateName": "Trening 1",
+      "date": "2026-12-09",
+      "createdAt": "2026-12-09T21:18:06.396Z",
+      "exercises": [
+        {
+          "id": "e31",
+          "templateExerciseId": "wt-narciarz",
+          "name": "Narciarz",
+          "sets": [
+            {
+              "id": "s-0-96to1",
+              "weight": 42,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-h43ps",
+              "weight": 42,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-2-0zggc",
+              "weight": 42,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-3-kw8a9",
+              "weight": 42,
+              "reps": 10,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e32",
+          "templateExerciseId": "wt-czworki",
+          "name": "Czwórki",
+          "sets": [
+            {
+              "id": "s-0-wao4m",
+              "weight": 89,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-wqvxz",
+              "weight": 89,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-2-4yjb4",
+              "weight": 89,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-3-3abk9",
+              "weight": 89,
+              "reps": 9,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e33",
+          "templateExerciseId": "wt-dwojki",
+          "name": "Dwójki",
+          "sets": [
+            {
+              "id": "s-0-pedgf",
+              "weight": 81,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-1-yc4fa",
+              "weight": 81,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-2-xt9rb",
+              "weight": 81,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-3-1qwxg",
+              "weight": 81,
+              "reps": 6,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e34",
+          "templateExerciseId": "wt-wyciskanie",
+          "name": "Wyciskanie",
+          "sets": [
+            {
+              "id": "s-0-2k47f",
+              "weight": 97.5,
+              "reps": 5,
+              "done": true
+            },
+            {
+              "id": "s-1-h535g",
+              "weight": 97.5,
+              "reps": 5,
+              "done": true
+            },
+            {
+              "id": "s-2-jkrhg",
+              "weight": 97.5,
+              "reps": 5,
+              "done": true
+            },
+            {
+              "id": "s-3-toz0x",
+              "weight": 97.5,
+              "reps": 5,
+              "done": true
+            }
+          ],
+          "progressionStep": 2.5
+        },
+        {
+          "id": "e35",
+          "templateExerciseId": "wt-brzuch-nogi",
+          "name": "Brzuch unoszenie nóg",
+          "sets": [
+            {
+              "id": "s-0-fqzrt",
+              "weight": 0,
+              "reps": 22,
+              "done": true
+            },
+            {
+              "id": "s-1-z13c6",
+              "weight": 0,
+              "reps": 22,
+              "done": true
+            },
+            {
+              "id": "s-2-fwn2j",
+              "weight": 0,
+              "reps": 22,
+              "done": true
+            }
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "e36",
+          "templateExerciseId": "wt-wyciskanie-hantli",
+          "name": "Wyciskanie hantli",
+          "sets": [
+            {
+              "id": "s-0-g3i8f",
+              "weight": 32,
+              "reps": 8,
+              "done": true
+            },
+            {
+              "id": "s-1-iza27",
+              "weight": 32,
+              "reps": 8,
+              "done": true
+            },
+            {
+              "id": "s-2-f9vbh",
+              "weight": 32,
+              "reps": 8,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e37",
+          "templateExerciseId": "wt-triceps-francuzy",
+          "name": "Triceps Francuzy",
+          "sets": [
+            {
+              "id": "s-0-xy25r",
+              "weight": 35,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-yzgzf",
+              "weight": 35,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-2-qi02l",
+              "weight": 35,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-3-44dyt",
+              "weight": 35,
+              "reps": 10,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e38",
+          "templateExerciseId": "wt-triceps-wyciag",
+          "name": "Triceps na wyciągu",
+          "sets": [
+            {
+              "id": "s-0-vtspp",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-9jy8t",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-2-ledhw",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-3-jmtpx",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e39",
+          "templateExerciseId": "wt-face-pull",
+          "name": "Face pull matiego 2 ruchy",
+          "sets": [
+            {
+              "id": "s-0-3nsth",
+              "weight": 12.5,
+              "reps": 11,
+              "done": true
+            },
+            {
+              "id": "s-1-bpp28",
+              "weight": 12.5,
+              "reps": 11,
+              "done": true
+            },
+            {
+              "id": "s-2-xpejr",
+              "weight": 12.5,
+              "reps": 11,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e310",
+          "templateExerciseId": "wt-biceps-modlitewnik",
+          "name": "Biceps modlitewnik",
+          "sets": [
+            {
+              "id": "s-0-eorjt",
+              "weight": 40,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-v796j",
+              "weight": 40,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-2-zfa5k",
+              "weight": 40,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-3-ufcrk",
+              "weight": 40,
+              "reps": 7,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "e311",
+          "templateExerciseId": "wt-rolowanie",
+          "name": "Rolowanie",
+          "sets": [
+            {
+              "id": "s-0-1g67j",
+              "weight": 0,
+              "reps": 1,
+              "done": true
+            }
+          ],
+          "isMobility": true
+        }
+      ]
+    },
+    {
+      "id": "log-starter-cz-3",
+      "templateId": "tpl-czwartek",
+      "templateName": "Trening 2",
+      "date": "2026-12-11",
+      "createdAt": "2026-12-11T21:18:06.396Z",
+      "sessionNote": "Ćwiczenie na odpalanie pośladka",
+      "exercises": [
+        {
+          "id": "c31",
+          "templateExerciseId": "cz-martwy-ciag",
+          "name": "Martwy ciąg",
+          "sets": [
+            {
+              "id": "s-0-zksyt",
+              "weight": 117.5,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-1-mcj2e",
+              "weight": 117.5,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-2-b1q65",
+              "weight": 117.5,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-3-sns2h",
+              "weight": 117.5,
+              "reps": 6,
+              "done": true
+            }
+          ],
+          "progressionStep": 2.5,
+          "note": "Dokładać po 2,5 kg"
+        },
+        {
+          "id": "c32",
+          "templateExerciseId": "cz-wykroki",
+          "name": "Wykroki z rotacją wsteczną (skręt brzucha)",
+          "sets": [
+            {
+              "id": "s-0-lfww4",
+              "weight": 25,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-1-9pbcb",
+              "weight": 25,
+              "reps": 6,
+              "done": true
+            },
+            {
+              "id": "s-2-o2tkw",
+              "weight": 25,
+              "reps": 6,
+              "done": true
+            }
+          ],
+          "note": "Każda noga"
+        },
+        {
+          "id": "c33",
+          "templateExerciseId": "cz-podciaganie-szeroko",
+          "name": "Podciąganie szeroko",
+          "sets": [
+            {
+              "id": "s-0-yrboe",
+              "weight": 0,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-1-42aen",
+              "weight": 0,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-2-bemug",
+              "weight": 0,
+              "reps": 6,
+              "done": true
+            }
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "c34",
+          "templateExerciseId": "cz-podciaganie-wasko",
+          "name": "Podciąganie wąsko",
+          "sets": [
+            {
+              "id": "s-0-6cv6h",
+              "weight": 0,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-1-wr77p",
+              "weight": 0,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-2-060ga",
+              "weight": 0,
+              "reps": 6,
+              "done": true
+            }
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "c35",
+          "templateExerciseId": "cz-przyciaganie-plecy",
+          "name": "Przyciąganie na plecy na wyciągu szeroko",
+          "sets": [
+            {
+              "id": "s-0-w5kds",
+              "weight": 82,
+              "reps": 8,
+              "done": true
+            },
+            {
+              "id": "s-1-dg3a4",
+              "weight": 82,
+              "reps": 7,
+              "done": true
+            },
+            {
+              "id": "s-2-292k1",
+              "weight": 82,
+              "reps": 7,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "c36",
+          "templateExerciseId": "cz-klatka-objetosc",
+          "name": "Klatka objętość",
+          "sets": [
+            {
+              "id": "s-0-bl1on",
+              "weight": 60,
+              "reps": 15,
+              "done": true
+            },
+            {
+              "id": "s-1-zn8nc",
+              "weight": 60,
+              "reps": 15,
+              "done": true
+            },
+            {
+              "id": "s-2-gbale",
+              "weight": 60,
+              "reps": 15,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "c37",
+          "templateExerciseId": "cz-rozciaganie",
+          "name": "Rozciąganie + rolowanie",
+          "sets": [
+            {
+              "id": "s-0-hys47",
+              "weight": 0,
+              "reps": 1,
+              "done": true
+            }
+          ],
+          "isMobility": true
+        }
+      ]
+    },
+    {
+      "id": "log-starter-nd-3",
+      "templateId": "tpl-niedziela",
+      "templateName": "Trening 3",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T21:18:06.396Z",
+      "exercises": [
+        {
+          "id": "n31",
+          "templateExerciseId": "nd-przysiady",
+          "name": "Przysiady",
+          "sets": [
+            {
+              "id": "s-0-bzmom",
+              "weight": 85,
+              "reps": 8,
+              "done": true
+            },
+            {
+              "id": "s-1-x1uqy",
+              "weight": 85,
+              "reps": 8,
+              "done": true
+            },
+            {
+              "id": "s-2-2y942",
+              "weight": 85,
+              "reps": 8,
+              "done": true
+            },
+            {
+              "id": "s-3-oi27y",
+              "weight": 85,
+              "reps": 8,
+              "done": true
+            }
+          ],
+          "progressionStep": 2.5,
+          "note": "Dokładać po 2,5 kg"
+        },
+        {
+          "id": "n32",
+          "templateExerciseId": "nd-wznosy-brama",
+          "name": "Wznosy ramion na bramie na barki",
+          "sets": [
+            {
+              "id": "s-0-cz3q7",
+              "weight": 7.5,
+              "reps": 12,
+              "done": true
+            },
+            {
+              "id": "s-1-axgou",
+              "weight": 7.5,
+              "reps": 12,
+              "done": true
+            },
+            {
+              "id": "s-2-of106",
+              "weight": 7.5,
+              "reps": 12,
+              "done": true
+            },
+            {
+              "id": "s-3-q94yb",
+              "weight": 7.5,
+              "reps": 12,
+              "done": true
+            },
+            {
+              "id": "s-4-685vi",
+              "weight": 7.5,
+              "reps": 12,
+              "done": true
+            },
+            {
+              "id": "s-5-ayhb3",
+              "weight": 7.5,
+              "reps": 12,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "n33",
+          "templateExerciseId": "nd-wznosy-ramion",
+          "name": "Wznosy ramion",
+          "sets": [
+            {
+              "id": "s-0-et5re",
+              "weight": 12,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-1-i7euf",
+              "weight": 12,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-2-t2lfw",
+              "weight": 12,
+              "reps": 9,
+              "done": true
+            }
+          ],
+          "isSuperset": true,
+          "note": "Superseria"
+        },
+        {
+          "id": "n34",
+          "templateExerciseId": "nd-unoszenie-nad-glowe",
+          "name": "Unoszenie hantli nad głowę",
+          "sets": [
+            {
+              "id": "s-0-bmcnb",
+              "weight": 22,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-tt1fp",
+              "weight": 22,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-2-2g7bj",
+              "weight": 22,
+              "reps": 10,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "n35",
+          "templateExerciseId": "nd-triceps-lokcie",
+          "name": "Triceps w oparciu łokci o wyciąg (miejsce na kolana)",
+          "sets": [
+            {
+              "id": "s-0-9qi44",
+              "weight": 20,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-1-55qd5",
+              "weight": 20,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-2-vszr8",
+              "weight": 20,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-3-6w06t",
+              "weight": 20,
+              "reps": 9,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "n36",
+          "templateExerciseId": "nd-biceps-kamil",
+          "name": "Biceps na wyciągu a la Kamil",
+          "sets": [
+            {
+              "id": "s-0-mpu8m",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-594ua",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-2-x3efu",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-3-xq2v6",
+              "weight": 28.75,
+              "reps": 10,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "n37",
+          "templateExerciseId": "nd-herkulesy",
+          "name": "Herkulesy",
+          "sets": [
+            {
+              "id": "s-0-pstg0",
+              "weight": 12.5,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-1-dikkh",
+              "weight": 12.5,
+              "reps": 9,
+              "done": true
+            },
+            {
+              "id": "s-2-hf5mo",
+              "weight": 12.5,
+              "reps": 9,
+              "done": true
+            }
+          ]
+        },
+        {
+          "id": "n38",
+          "templateExerciseId": "nd-odwrocone-brzuszki",
+          "name": "Odwrócone brzuszki",
+          "sets": [
+            {
+              "id": "s-0-ucwsr",
+              "weight": 0,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-1-jgah1",
+              "weight": 0,
+              "reps": 10,
+              "done": true
+            },
+            {
+              "id": "s-2-utuzl",
+              "weight": 0,
+              "reps": 10,
+              "done": true
+            }
+          ],
+          "isBodyweight": true
+        },
+        {
+          "id": "n39",
+          "templateExerciseId": "nd-brzuch-mata",
+          "name": "Brzuch na macie — scyzoryki z nogami w górze",
+          "sets": [
+            {
+              "id": "s-0-8n3nz",
+              "weight": 0,
+              "reps": 5,
+              "done": true
+            },
+            {
+              "id": "s-1-g77np",
+              "weight": 0,
+              "reps": 5,
+              "done": true
+            },
+            {
+              "id": "s-2-xw5xk",
+              "weight": 0,
+              "reps": 5,
+              "done": true
+            }
+          ],
+          "isBodyweight": true,
+          "note": "Udało się 5x 3 serie"
+        },
+        {
+          "id": "n310",
+          "templateExerciseId": "nd-rozciaganie",
+          "name": "Rozciąganie + rolowanie",
+          "sets": [
+            {
+              "id": "s-0-e0brp",
+              "weight": 0,
+              "reps": 1,
+              "done": true
+            }
+          ],
+          "isMobility": true
+        }
+      ]
+    }
+  ]
+}
